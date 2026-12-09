@@ -1,0 +1,26 @@
+{
+  "raw_rows": 20220,
+  "exact_duplicates_removed": 220,
+  "duplicate_order_ids_removed": 0,
+  "region_case_whitespace_fixed": 491,
+  "region_missing_filled_from_city": 120,
+  "customer_id_missing_set_to_UNKNOWN": 150,
+  "date_format_dmy_converted": 249,
+  "invalid_dates_rejected": 40,
+  "zero_quantity_rejected": 60,
+  "sales_missing_recomputed": 80,
+  "sales_negative_corrected": 120,
+  "sales_outlier_corrected": 25,
+  "clean_rows": 19900,
+  "rejected_rows": 100,
+  "clean_total_sales": 69552050.25,
+  "date_min": "2023-01-01",
+  "date_max": "2024-12-31",
+  "dim_rows": {
+    "dim_date": 731,
+    "dim_product": 28,
+    "dim_geography": 16,
+    "dim_customer": 2499,
+    "fact_sales": 19900
+  }
+}

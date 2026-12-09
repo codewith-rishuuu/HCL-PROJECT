@@ -1,0 +1,101 @@
+Order_ID,Order_Date,Customer_ID,Segment,Region,City,Category,Product_Name,Unit_Price,Quantity,Discount,Sales,Payment_Mode,Reject_Reason
+ORD117020,,C02065,Consumer,South,Kochi,Sports,Badminton Racket,1418.76,5,0.1,6384.42,UPI,Unparseable/impossible Order_Date
+ORD119514,,C00641,Consumer,West,Mumbai,Sports,Football,923.9,1,0.0,923.9,Net Banking,Unparseable/impossible Order_Date
+ORD119762,,C00702,Consumer,North,Jaipur,Electronics,Gaming Mouse,1441.29,1,0.1,1297.16,Debit Card,Unparseable/impossible Order_Date
+ORD108683,,C02178,Consumer,West,Surat,Electronics,Webcam,2204.52,2,0.15,3747.68,Credit Card,Unparseable/impossible Order_Date
+ORD103794,,C00113,Corporate,North,Chandigarh,Beauty,Sunscreen,427.61,2,0.0,855.22,Credit Card,Unparseable/impossible Order_Date
+ORD110215,,C01247,Corporate,North,Chandigarh,Electronics,Bluetooth Speaker,1885.43,1,0.15,1602.62,Credit Card,Unparseable/impossible Order_Date
+ORD118394,,C00555,Consumer,West,Mumbai,Beauty,Face Serum,873.71,1,0.0,873.71,Net Banking,Unparseable/impossible Order_Date
+ORD102742,,C01584,Consumer,North,Delhi,Home & Kitchen,Table Lamp,901.79,2,0.05,1713.4,Debit Card,Unparseable/impossible Order_Date
+ORD118027,,C01583,Consumer,North,Jaipur,Beauty,Sunscreen,456.48,1,0.1,410.83,Net Banking,Unparseable/impossible Order_Date
+ORD111295,,C02392,Consumer,South,Chennai,Home & Kitchen,Table Lamp,866.04,5,0.1,3897.18,UPI,Unparseable/impossible Order_Date
+ORD113856,,C02485,Consumer,East,Patna,Electronics,Bluetooth Speaker,1927.19,1,0.2,1541.75,Net Banking,Unparseable/impossible Order_Date
+ORD117183,,C00037,Consumer,West,Ahmedabad,Electronics,Webcam,2107.52,2,0.15,3582.78,Debit Card,Unparseable/impossible Order_Date
+ORD109496,,C01451,Consumer,East,Kolkata,Home & Kitchen,Mixer Grinder,3301.89,3,0.1,8915.1,Net Banking,Unparseable/impossible Order_Date
+ORD113876,,C01895,Consumer,East,Patna,Electronics,Bluetooth Speaker,1925.53,4,0.0,7702.12,Credit Card,Unparseable/impossible Order_Date
+ORD111503,,C02300,Consumer,West,Pune,Home & Kitchen,Air Fryer,4577.65,5,0.05,21743.84,Debit Card,Unparseable/impossible Order_Date
+ORD102852,,C00331,Home Office,South,Bengaluru,Electronics,Gaming Mouse,1523.93,1,0.0,1523.93,Debit Card,Unparseable/impossible Order_Date
+ORD115002,,C00594,Corporate,West,Ahmedabad,Electronics,Bluetooth Speaker,1850.86,2,0.05,3516.63,Debit Card,Unparseable/impossible Order_Date
+ORD118041,,C01329,Consumer,North,Chandigarh,Electronics,Power Bank,1263.41,2,0.05,2400.48,Net Banking,Unparseable/impossible Order_Date
+ORD118453,,C01915,Home Office,East,Kolkata,Sports,Cricket Bat,1987.58,1,0.1,1788.82,Net Banking,Unparseable/impossible Order_Date
+ORD107158,,C01880,Consumer,West,Pune,Home & Kitchen,Bedsheet Set,1494.06,1,0.0,1494.06,Debit Card,Unparseable/impossible Order_Date
+ORD116405,,C02162,Consumer,North,Jaipur,Electronics,Smart Watch,6000.57,1,0.1,5400.51,Net Banking,Unparseable/impossible Order_Date
+ORD101885,,C02090,Corporate,South,Chennai,Beauty,Lipstick Set,825.26,3,0.0,2475.78,UPI,Unparseable/impossible Order_Date
+ORD103738,,C00581,Consumer,North,Chandigarh,Electronics,Gaming Mouse,1523.62,1,0.0,1523.62,UPI,Unparseable/impossible Order_Date
+ORD105983,,C02110,Consumer,West,Mumbai,Sports,Dumbbell Set,2425.25,3,0.0,7275.75,Debit Card,Unparseable/impossible Order_Date
+ORD113064,,C00790,Consumer,West,Ahmedabad,Beauty,Perfume,2017.76,1,0.0,2017.76,Debit Card,Unparseable/impossible Order_Date
+ORD101156,,C00803,Consumer,West,Ahmedabad,Fashion,Formal Shirt,1643.44,1,0.1,1479.1,Cash on Delivery,Unparseable/impossible Order_Date
+ORD112433,,C02435,Corporate,South,Hyderabad,Sports,Dumbbell Set,2442.98,2,0.0,4885.96,Cash on Delivery,Unparseable/impossible Order_Date
+ORD107771,,C02143,Consumer,West,Surat,Sports,Yoga Mat,779.05,1,0.1,701.14,Credit Card,Unparseable/impossible Order_Date
+ORD102030,,C01018,Consumer,West,Ahmedabad,Electronics,Bluetooth Speaker,1868.03,1,0.0,1868.03,Debit Card,Unparseable/impossible Order_Date
+ORD114030,,C00327,Consumer,North,Delhi,Electronics,Wireless Earbuds,2533.81,2,0.1,4560.86,Cash on Delivery,Unparseable/impossible Order_Date
+ORD104808,,C00238,Consumer,North,Lucknow,Beauty,Hair Dryer,1619.4,3,0.1,4372.38,Debit Card,Unparseable/impossible Order_Date
+ORD111760,,C00696,Home Office,North,Jaipur,Beauty,Sunscreen,461.74,2,0.0,923.48,Net Banking,Unparseable/impossible Order_Date
+ORD108393,,C00041,Consumer,North,Jaipur,Sports,Badminton Racket,1467.62,1,0.0,1467.62,Credit Card,Unparseable/impossible Order_Date
+ORD111421,,C00918,Home Office,North,Jaipur,Sports,Dumbbell Set,2620.52,4,0.05,9957.98,UPI,Unparseable/impossible Order_Date
+ORD112399,,C00159,Consumer,West,Surat,Electronics,Wireless Earbuds,2492.47,3,0.1,6729.67,UPI,Unparseable/impossible Order_Date
+ORD112547,,C00959,Consumer,West,Pune,Electronics,Power Bank,1274.92,3,0.0,3824.76,UPI,Unparseable/impossible Order_Date
+ORD116228,,C02400,Consumer,North,Jaipur,Fashion,Handbag,2239.64,1,0.0,2239.64,UPI,Unparseable/impossible Order_Date
+ORD104639,,C00713,Corporate,North,Lucknow,Electronics,Smart Watch,6057.76,1,0.05,5754.87,UPI,Unparseable/impossible Order_Date
+ORD115655,,C02158,Consumer,South,Hyderabad,Fashion,Sunglasses,1232.13,1,0.1,1108.92,Credit Card,Unparseable/impossible Order_Date
+ORD116066,,C00099,Consumer,East,Kolkata,Sports,Badminton Racket,1452.59,1,0.0,1452.59,UPI,Unparseable/impossible Order_Date
+ORD105084,2023-03-05,C01514,Consumer,North,Jaipur,Electronics,Power Bank,1355.09,0,0.0,4065.27,Credit Card,Quantity <= 0
+ORD114288,2024-03-29,C00197,Consumer,East,Kolkata,Beauty,Lipstick Set,799.92,0,0.05,759.92,Cash on Delivery,Quantity <= 0
+ORD111836,2023-05-24,C00495,Corporate,North,Chandigarh,Sports,Football,857.23,0,0.0,3428.92,Debit Card,Quantity <= 0
+ORD113223,2024-12-04,C00594,Consumer,West,Surat,Fashion,Formal Shirt,1610.66,0,0.15,1369.06,UPI,Quantity <= 0
+ORD109159,2023-05-10,C01386,Consumer,West,Ahmedabad,Fashion,Denim Jacket,2915.06,0,0.15,9911.2,Cash on Delivery,Quantity <= 0
+ORD114763,2023-08-04,C01750,Consumer,West,Ahmedabad,Home & Kitchen,Mixer Grinder,3098.58,0,0.1,5577.44,Credit Card,Quantity <= 0
+ORD109752,2023-08-22,C00011,Consumer,North,Delhi,Beauty,Perfume,1999.51,0,0.0,3999.02,Cash on Delivery,Quantity <= 0
+ORD103439,2023-12-21,C00079,Corporate,East,Guwahati,Electronics,Gaming Mouse,1513.62,0,0.0,1513.62,Cash on Delivery,Quantity <= 0
+ORD109347,2023-03-03,C01659,Consumer,East,Bhubaneswar,Beauty,Face Serum,908.47,0,0.05,863.05,Debit Card,Quantity <= 0
+ORD106961,2023-10-03,C02463,Consumer,West,Ahmedabad,Fashion,Handbag,2239.5,0,0.0,11197.5,UPI,Quantity <= 0
+ORD115629,2023-10-27,C00279,Home Office,South,Bengaluru,Fashion,Formal Shirt,1665.18,0,0.0,1665.18,Cash on Delivery,Quantity <= 0
+ORD119784,2024-03-04,C00451,Consumer,North,Delhi,Beauty,Sunscreen,452.18,0,0.15,384.35,Credit Card,Quantity <= 0
+ORD115957,2024-08-19,C00195,Consumer,South,Kochi,Electronics,Power Bank,1311.16,0,0.0,5244.64,UPI,Quantity <= 0
+ORD119835,2024-03-04,C01824,Consumer,East,Kolkata,Electronics,Webcam,2297.72,0,0.1,6203.84,UPI,Quantity <= 0
+ORD105784,2024-12-31,C02155,Consumer,South,Kochi,Sports,Yoga Mat,796.51,0,0.2,1274.42,Net Banking,Quantity <= 0
+ORD114163,2023-10-03,C00484,Consumer,East,Guwahati,Sports,Cricket Bat,1951.81,0,0.2,7807.24,UPI,Quantity <= 0
+ORD107669,2023-07-28,C00985,Corporate,West,Pune,Electronics,Wireless Earbuds,2433.12,0,0.05,4622.93,Debit Card,Quantity <= 0
+ORD102005,2023-06-14,C02275,Consumer,South,Kochi,Electronics,Bluetooth Speaker,1924.45,0,0.1,1732.01,Debit Card,Quantity <= 0
+ORD109107,2024-05-31,C01912,Consumer,West,Surat,Sports,Yoga Mat,818.36,0,0.0,1636.72,Net Banking,Quantity <= 0
+ORD110512,2024-04-28,C00729,Corporate,East,Bhubaneswar,Electronics,Webcam,2099.12,0,0.2,3358.59,Credit Card,Quantity <= 0
+ORD103914,2024-01-26,C01160,Consumer,South,Chennai,Beauty,Hair Dryer,1572.42,0,0.15,1336.56,Debit Card,Quantity <= 0
+ORD108568,2023-08-11,C02272,Home Office,North,Chandigarh,Fashion,Formal Shirt,1601.0,0,0.2,2561.6,UPI,Quantity <= 0
+ORD111271,2023-12-04,C01072,Consumer,West,Surat,Fashion,Formal Shirt,1608.43,0,0.0,3216.86,Debit Card,Quantity <= 0
+ORD116351,2024-08-12,C00317,Consumer,North,Delhi,Sports,Dumbbell Set,2454.41,0,0.2,7854.11,UPI,Quantity <= 0
+ORD117980,2023-11-01,C01259,Consumer,West,Mumbai,Fashion,Handbag,2296.45,0,0.0,2296.45,Net Banking,Quantity <= 0
+ORD107628,2023-06-04,C01002,Corporate,North,Jaipur,Sports,Dumbbell Set,2469.82,0,0.1,2222.84,Credit Card,Quantity <= 0
+ORD116909,2024-05-07,C01447,Corporate,South,Bengaluru,Home & Kitchen,Water Bottle,476.1,0,0.0,952.2,Net Banking,Quantity <= 0
+ORD112901,2024-07-30,C01541,Consumer,East,Guwahati,Fashion,Sunglasses,1176.09,0,0.05,5586.43,Net Banking,Quantity <= 0
+ORD115452,2023-07-20,C02079,Home Office,North,Jaipur,Electronics,Wireless Earbuds,2551.53,0,0.1,6889.13,UPI,Quantity <= 0
+ORD104350,2024-07-12,C00328,Consumer,North,Jaipur,Fashion,Cotton T-Shirt,729.19,0,0.1,2625.08,Net Banking,Quantity <= 0
+ORD110332,2024-07-24,C01926,Consumer,North,Chandigarh,Home & Kitchen,Air Fryer,4639.65,0,0.1,4175.68,UPI,Quantity <= 0
+ORD107785,2023-05-11,C01955,Consumer,West,Surat,Electronics,Wireless Earbuds,2514.95,0,0.0,10059.8,UPI,Quantity <= 0
+ORD108604,2024-03-09,C02293,Consumer,North,Lucknow,Electronics,Gaming Mouse,1513.6,0,0.0,1513.6,Debit Card,Quantity <= 0
+ORD110011,2023-10-09,C01807,Home Office,North,Jaipur,Electronics,Webcam,2163.03,0,0.0,2163.03,Net Banking,Quantity <= 0
+ORD105832,2024-09-06,C00243,Consumer,East,Patna,Fashion,Denim Jacket,2931.3,0,0.15,2491.61,UPI,Quantity <= 0
+ORD110615,2023-02-10,C01567,Consumer,West,Mumbai,Home & Kitchen,Table Lamp,885.5,0,0.15,752.67,Credit Card,Quantity <= 0
+ORD117879,2024-01-17,C00892,Consumer,South,Chennai,Home & Kitchen,Bedsheet Set,1426.1,0,0.0,2852.2,Net Banking,Quantity <= 0
+ORD111529,2024-10-22,C00644,Corporate,East,Bhubaneswar,Beauty,Perfume,2031.39,0,0.0,4062.78,Cash on Delivery,Quantity <= 0
+ORD109224,2024-06-20,C01149,Consumer,North,Lucknow,Beauty,Hair Dryer,1544.42,0,0.1,5559.91,Debit Card,Quantity <= 0
+ORD117616,2024-12-13,C01554,Consumer,North,Lucknow,Home & Kitchen,Cookware Set,2906.42,0,0.0,2906.42,Net Banking,Quantity <= 0
+ORD112042,2023-10-21,C01074,Home Office,South,Bengaluru,Sports,Yoga Mat,767.76,0,0.05,729.37,UPI,Quantity <= 0
+ORD114182,2024-01-28,C00313,Corporate,South,Chennai,Home & Kitchen,Mixer Grinder,3255.2,0,0.0,3255.2,Debit Card,Quantity <= 0
+ORD116883,2024-04-16,C00001,Consumer,West,Ahmedabad,Sports,Football,940.06,0,0.0,2820.18,Cash on Delivery,Quantity <= 0
+ORD109541,2024-12-16,C02273,Consumer,North,Jaipur,Electronics,Power Bank,1289.35,0,0.15,3287.84,Debit Card,Quantity <= 0
+ORD103985,2024-05-14,C00559,Consumer,East,Bhubaneswar,Beauty,Sunscreen,460.52,0,0.2,368.42,Credit Card,Quantity <= 0
+ORD108500,2024-07-29,C02261,Consumer,North,Lucknow,Sports,Badminton Racket,1442.98,0,0.0,2885.96,Net Banking,Quantity <= 0
+ORD112426,2024-01-13,C00323,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,2450.79,0,0.2,1960.63,Debit Card,Quantity <= 0
+ORD101226,2023-09-20,C00845,Consumer,West,Pune,Electronics,Smart Watch,5732.33,0,0.05,5445.71,Cash on Delivery,Quantity <= 0
+ORD109566,2023-09-09,C01371,Consumer,West,Mumbai,Fashion,Handbag,2191.63,0,0.0,2191.63,Credit Card,Quantity <= 0
+ORD106170,2024-05-28,C01894,Consumer,East,Bhubaneswar,Beauty,Lipstick Set,776.13,0,0.0,1552.26,Net Banking,Quantity <= 0
+ORD101864,2023-01-28,C01031,Consumer,South,Hyderabad,Electronics,Power Bank,1266.33,0,0.1,1139.7,Cash on Delivery,Quantity <= 0
+ORD102007,2024-08-10,C01823,Consumer,East,Guwahati,Fashion,Cotton T-Shirt,677.44,0,0.05,643.57,Debit Card,Quantity <= 0
+ORD107923,2023-03-28,C01043,Consumer,North,Jaipur,Home & Kitchen,Mixer Grinder,3214.92,0,0.0,3214.92,Cash on Delivery,Quantity <= 0
+ORD117674,2024-06-28,C00848,Consumer,North,Delhi,Electronics,Power Bank,1292.59,0,0.0,1292.59,Debit Card,Quantity <= 0
+ORD112344,2024-06-24,C02466,Consumer,West,Ahmedabad,Sports,Football,918.46,0,0.0,1836.92,UPI,Quantity <= 0
+ORD101563,2024-06-25,C02359,Consumer,North,Chandigarh,Electronics,Power Bank,1322.7,0,0.15,2248.59,UPI,Quantity <= 0
+ORD101713,2023-02-24,C01870,Corporate,West,Mumbai,Beauty,Lipstick Set,771.75,0,0.2,617.4,Credit Card,Quantity <= 0
+ORD106005,2023-10-12,C01693,Corporate,North,Jaipur,Fashion,Handbag,2106.62,0,0.0,2106.62,Credit Card,Quantity <= 0
+ORD114040,2023-01-30,C02349,Consumer,North,Delhi,Electronics,Smart Watch,5773.5,0,0.15,9814.95,UPI,Quantity <= 0
+ORD115404,2024-08-15,C01480,Corporate,West,Pune,Sports,Cricket Bat,2030.28,0,0.1,3654.5,Net Banking,Quantity <= 0

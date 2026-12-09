@@ -1,0 +1,98 @@
+<title>Sales Performance Dashboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: sticky slicer bar -> KPI strip -> wide trend -> three ranked bar panels that cross-filter on click. */
+:root{--bg:#f3f5f7;--panel:#fff;--ink:#14212b;--mute:#5b6b78;--line:#dfe5ea;--accent:#0b6e8a;--accent2:#e08a1e;--bar:#7fb3c4;--good:#1f8a4c;--bad:#c23b32;--chip:#e8eef2;
+--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1419;--panel:#161e25;--ink:#e6edf2;--mute:#92a2af;--line:#26323c;--accent:#4cb6d3;--accent2:#f0a548;--bar:#2f6578;--good:#4cc27f;--bad:#ef6f66;--chip:#1f2a33;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1419;--panel:#161e25;--ink:#e6edf2;--mute:#92a2af;--line:#26323c;--accent:#4cb6d3;--accent2:#f0a548;--bar:#2f6578;--good:#4cc27f;--bad:#ef6f66;--chip:#1f2a33;color-scheme:dark}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:14px/1.45 var(--sans);padding-block:0 32px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+header{padding-block:20px 12px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+h1{font-size:22px;font-weight:600;margin:0;letter-spacing:-.01em}
+.sub{color:var(--mute);font-size:12px;font-family:var(--mono)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:8px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;border-block:1px solid var(--line)}
+.grp{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}.grp b{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);font-weight:500;margin-right:2px}
+button.chip{font:inherit;font-size:12.5px;border:1px solid var(--line);background:var(--chip);color:var(--ink);padding:4px 10px;border-radius:5px;cursor:pointer}
+button.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+button.chip:focus-visible,button.reset:focus-visible,.row:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.reset{margin-left:auto;font:inherit;font-size:12px;background:none;border:none;color:var(--accent);cursor:pointer;text-decoration:underline}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-block:16px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0}
+.kpi .l{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--mute)}
+.kpi .v{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:2px;overflow-wrap:anywhere}
+.kpi .d{font-size:12px;color:var(--mute);font-family:var(--mono)}
+.d.up{color:var(--good)}.d.dn{color:var(--bad)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(12,1fr)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;min-width:0}
+.panel h2{font-size:13px;font-weight:600;margin:0 0 2px}.panel .n{color:var(--mute);font-size:12px;margin:0 0 10px}
+.c12{grid-column:span 12}.c6{grid-column:span 6}.c4{grid-column:span 4}
+@media(max-width:860px){.c6,.c4{grid-column:span 12}}
+.row{display:grid;grid-template-columns:minmax(90px,150px) 1fr 72px;gap:8px;align-items:center;padding:3px 4px;border-radius:4px;cursor:pointer;font-size:12.5px}
+.row:hover{background:var(--chip)}.row[aria-pressed=true]{background:var(--chip);outline:1px solid var(--accent)}
+.row .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.row .tr{background:transparent;height:12px}
+.row .fl{height:12px;background:var(--bar);border-radius:2px}.row[aria-pressed=true] .fl,.row:hover .fl{background:var(--accent)}
+.row .vl{font-family:var(--mono);font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+svg text{fill:var(--mute);font-family:var(--mono);font-size:11px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--mute);margin-bottom:6px}.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+footer{color:var(--mute);font-size:12px;margin-top:16px}
+</style>
+<div class="wrap">
+<header><h1>Sales Performance Dashboard</h1><span class="sub" id="meta"></span></header>
+<div class="bar" role="group" aria-label="Slicers">
+ <div class="grp" id="sl-year"><b>Year</b></div><div class="grp" id="sl-region"><b>Region</b></div><div class="grp" id="sl-cat"><b>Category</b></div>
+ <button class="reset" id="reset">Clear filters</button></div>
+<section class="kpis" id="kpis" aria-label="Key performance indicators"></section>
+<div class="grid">
+ <div class="panel c12"><h2>Monthly sales trend</h2><p class="n" id="trendnote"></p><div class="legend" id="legend"></div><svg id="trend" width="100%" viewBox="0 0 1100 260" role="img" aria-label="Monthly sales by year"></svg></div>
+ <div class="panel c4"><h2>Top 10 products</h2><p class="n">Click a product row to see its trend</p><div id="prod"></div></div>
+ <div class="panel c4"><h2>Sales by region</h2><p class="n">Click to filter the whole page</p><div id="reg"></div></div>
+ <div class="panel c4"><h2>Sales by category</h2><p class="n">Click to filter the whole page</p><div id="cat"></div></div>
+</div>
+<footer>Source: 19,900 cleaned orders (Jan 2023 to Dec 2024), reconciled to Oracle star schema. Amounts in Indian rupees. Dataset is synthetic.</footer>
+</div>
+<script>
+const D=/*DATA*/[]; // [year,month,region,category,product,sales,orders,units,gross]
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const uniq=i=>[...new Set(D.map(r=>r[i]))].sort();
+const Y=uniq(0),REG=uniq(2),CAT=uniq(3);
+const S={year:null,region:null,cat:null,prod:null};
+const inr=n=>'₹'+(n>=1e7?(n/1e7).toFixed(2)+' Cr':n>=1e5?(n/1e5).toFixed(2)+' L':Math.round(n).toLocaleString('en-IN'));
+const full=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+const $=id=>document.getElementById(id);
+function filt(skip){return D.filter(r=>(skip=='year'||!S.year||r[0]==S.year)&&(skip=='region'||!S.region||r[2]==S.region)&&(skip=='cat'||!S.cat||r[3]==S.cat)&&(skip=='prod'||!S.prod||r[4]==S.prod))}
+function sum(rows){return rows.reduce((a,r)=>(a.s+=r[5],a.o+=r[6],a.u+=r[7],a.g+=r[8],a),{s:0,o:0,u:0,g:0})}
+function chips(id,vals,key){const el=$(id);el.querySelectorAll('button').forEach(b=>b.remove());
+ [null,...vals].forEach(v=>{const b=document.createElement('button');b.className='chip';b.textContent=v??'All';b.setAttribute('aria-pressed',S[key]==v);b.onclick=()=>{S[key]=v;if(key!='prod')S.prod=S.prod;render()};el.appendChild(b)})}
+function bars(id,items,key,max){ // items:[name,value]
+ $(id).innerHTML=items.map(([n,v])=>`<div class="row" tabindex="0" role="button" data-k="${n}" aria-pressed="${S[key]==n}" title="${n}: ${full(v)}"><span class="nm">${n}</span><span class="tr"><div class="fl" style="width:${max?v/max*100:0}%"></div></span><span class="vl">${inr(v)}</span></div>`).join('')||'<p class="n">No data</p>';
+ $(id).querySelectorAll('.row').forEach(r=>{const f=()=>{S[key]=S[key]==r.dataset.k?null:r.dataset.k;render()};r.onclick=f;r.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();f()}}})}
+function group(rows,i){const m={};rows.forEach(r=>m[r[i]]=(m[r[i]]||0)+r[5]);return Object.entries(m).sort((a,b)=>b[1]-a[1])}
+function trend(){
+ const rows=filt('year'),ys=S.year?[+S.year]:Y,col=['#7a8a96',getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()];
+ const series=ys.map(y=>MON.map((_,m)=>rows.filter(r=>r[0]==y&&r[1]==m+1).reduce((a,r)=>a+r[5],0)));
+ const mx=Math.max(1,...series.flat())*1.12,W=1100,H=260,L=64,B=28,T=10,x=i=>L+i*(W-L-56)/11,y=v=>H-B-v/mx*(H-B-T);
+ let s='';const step=niceStep(mx/5);for(let v=0;v<=mx;v+=step){s+=`<line x1="${L}" x2="${W-56}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${inr(v)}</text>`}
+ MON.forEach((m,i)=>s+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${m}</text>`);
+ series.forEach((a,k)=>{const c=ys.length==1?'var(--accent)':(k==0?'var(--mute)':'var(--accent)');
+  s+=`<polyline fill="none" stroke="${c}" stroke-width="2.4" points="${a.map((v,i)=>x(i)+','+y(v)).join(' ')}"/>`;
+  a.forEach((v,i)=>s+=`<circle cx="${x(i)}" cy="${y(v)}" r="${i==11?5:2.6}" fill="${c}"><title>${ys[k]} ${MON[i]}: ${full(v)}</title></circle>`);
+  const last=a[11];s+=`<text x="${x(11)+10}" y="${y(last)+4}" text-anchor="start" style="fill:${c}">${ys[k]}</text>`});
+ $('trend').innerHTML=s;
+ $('legend').innerHTML=ys.map((yy,k)=>`<span><i style="background:${ys.length==1||k==1?'var(--accent)':'var(--mute)'}"></i>${yy}</span>`).join('');
+ $('trendnote').textContent=S.prod?`Showing ${S.prod}`:'All products in the current selection';}
+function niceStep(r){const p=10**Math.floor(Math.log10(r)),f=r/p;return (f<=1?1:f<=2?2:f<=5?5:10)*p}
+function render(){
+ chips('sl-year',Y,'year');chips('sl-region',REG,'region');chips('sl-cat',CAT,'cat');
+ const cur=sum(filt()),prevY=S.year?+S.year-1:null,prev=prevY&&Y.includes(prevY)?sum(D.filter(r=>r[0]==prevY&&(!S.region||r[2]==S.region)&&(!S.cat||r[3]==S.cat)&&(!S.prod||r[4]==S.prod))):null;
+ const delta=prev&&prev.s?(cur.s/prev.s-1)*100:null;
+ const k=[['Total sales',inr(cur.s),delta==null?'full period':`${delta>=0?'▲':'▼'} ${Math.abs(delta).toFixed(1)}% vs ${prevY}`,delta==null?'':delta>=0?'up':'dn'],['Orders',cur.o.toLocaleString('en-IN'),'',''],['Avg order value',full(cur.o?cur.s/cur.o:0),'',''],['Units sold',cur.u.toLocaleString('en-IN'),'',''],['Discount given',(cur.g?(1-cur.s/cur.g)*100:0).toFixed(1)+'%','of list price',''],['Avg sales / month',inr(cur.s/(S.year?12:24)),'','']];
+ $('kpis').innerHTML=k.map(([l,v,d,c])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="d ${c}">${d||'&nbsp;'}</div></div>`).join('');
+ const p=group(filt('prod'),4).slice(0,10);bars('prod',p,'prod',p[0]?.[1]);
+ const r=group(filt('region'),2);bars('reg',r,'region',r[0]?.[1]);const c=group(filt('cat'),3);bars('cat',c,'cat',c[0]?.[1]);
+ trend();
+ $('meta').textContent=[S.year||'2023-24',S.region||'All regions',S.cat||'All categories'].join(' · ');}
+$('reset').onclick=()=>{S.year=S.region=S.cat=S.prod=null;render()};
+render();
+</script>

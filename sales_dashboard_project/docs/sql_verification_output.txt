@@ -1,0 +1,35 @@
+                                      check_name      actual    expected
+                                 fact_sales rows    19900.00    19900.00
+                                     total sales 69552050.25 69552050.25
+                               orphan product FK        0.00        0.00
+                                  orphan date FK        0.00        0.00
+                                  negative sales        0.00        0.00
+sales <> price*qty*(1-disc) (> 1 paisa rounding)        0.00        0.00
+
+Q1 KPIs:
+  total_sales  total_orders  avg_order_value  units_sold  identified_customers
+ 69552050.25         19900          3495.08       38428                  2498
+
+Top10:
+     product_name       category  total_sales  sales_rank
+     Smart Watch    Electronics   7544872.80           1
+       Air Fryer Home & Kitchen   5321247.70           2
+   Mixer Grinder Home & Kitchen   4217944.70           3
+   Running Shoes        Fashion   4133422.17           4
+    Cookware Set Home & Kitchen   3830375.82           5
+    Denim Jacket        Fashion   3757835.75           6
+Wireless Earbuds    Electronics   3100050.08           7
+         Handbag        Fashion   3009327.37           8
+    Dumbbell Set         Sports   2937233.71           9
+          Webcam    Electronics   2899589.21          10
+
+Regions:
+ region  total_sales  orders  pct_of_total
+ North  22296514.09    6305         32.06
+ South  19632478.42    5556         28.23
+  West  17156945.02    5045         24.67
+  East  10466112.72    2994         15.05
+
+view vw_top_products rows: 10
+
+ALL CHECKS PASSED
